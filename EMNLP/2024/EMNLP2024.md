@@ -4202,6 +4202,11 @@
 - 论文链接：[https://aclanthology.org/2024.emnlp-main.491/](https://aclanthology.org/2024.emnlp-main.491/)
 - 代码链接：[https://github.com/gangiswag/llm-reranker](https://github.com/gangiswag/llm-reranker)
 
+#### ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods
+
+- 论文链接：[https://aclanthology.org/2024.emnlp-main.493/](https://aclanthology.org/2024.emnlp-main.493/)
+- 代码链接：[https://github.com/ruoyuxie/recall](https://github.com/ruoyuxie/recall)
+
 #### Revisiting Who’s Harry Potter: Towards Targeted Unlearning from a Causal Intervention Perspective
 
 - 论文链接：[https://aclanthology.org/2024.emnlp-main.495/](https://aclanthology.org/2024.emnlp-main.495/)
